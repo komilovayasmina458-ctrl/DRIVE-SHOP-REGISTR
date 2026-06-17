@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #1e1e24;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    background-image: url("https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?q=80&w=1920");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.register-container {
+    background-color: #2a2a35;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.register-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.register-header .logo {
+    font-size: 26px;
+    color: #00ff88;
+    margin-bottom: 5px;
+}
+
+.register-header p {
+    color: #a0a0a0;
+    font-size: 14px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #e0e0e0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    background-color: #191922;
+    border: 1px solid #444455;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #00ff88;
+}
+
+.policy-checkbox {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.policy-checkbox input {
+    margin-right: 10px;
+}
+
+.policy-checkbox label {
+    font-size: 13px;
+    color: #a0a0a0;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #00ff88;
+    color: #1e1e24;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #00dd77;
+}
+
+.register-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #a0a0a0;
+}
+
+.register-footer a {
+    color: #00ff88;
+    text-decoration: none;
+}
+
+.register-footer a:hover {
+    text-decoration: underline;}
